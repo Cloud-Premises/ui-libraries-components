@@ -1,4 +1,4 @@
-# UI Libraries Collection 🎨
+# React UI Libraries Component Collection 🎨
 
 A comprehensive collection of UI component libraries and animation libraries for React/Next.js projects with automated installation scripts. Choose your preferred stack and get started in seconds.
 
@@ -842,3 +842,4 @@ If you find this repository helpful, please consider giving it a star! ⭐
 * **Documentation:** Each library folder contains detailed README
 
 ---
+
