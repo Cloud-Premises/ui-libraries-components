@@ -66,6 +66,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This inaugural release establishes the foundation for a comprehensive UI libraries resource. The collection focuses on helping developers make informed decisions when choosing UI component libraries and animation frameworks for their projects.
 
 **Key Features:**
+
 - **6 Major UI Libraries** compared across 5 critical dimensions
 - **5 Animation Libraries** evaluated for different use cases
 - **Multi-Framework Support** with dedicated sections for React, Vue, Angular, Svelte, and Vanilla JS
@@ -73,6 +74,7 @@ This inaugural release establishes the foundation for a comprehensive UI librari
 - **Extensible Structure** designed for community contributions
 
 **Target Audience:**
+
 - Frontend developers evaluating UI libraries
 - Teams standardizing component libraries
 - Project leads making architectural decisions
@@ -94,6 +96,6 @@ Thanks to all contributors who helped shape this initial release!
 
 ## Links
 
-- [Repository](https://github.com/cloud-premises/ui-libraries-collection)
-- [Issues](https://github.com/cloud-premises/ui-libraries-collection/issues)
-- [Discussions](https://github.com/cloud-premises/ui-libraries-collection/discussions)
+- [Repository](https://github.com/cloud-premises/ui-libraries-components)
+- [Issues](https://github.com/cloud-premises/ui-libraries-components/issues)
+- [Discussions](https://github.com/cloud-premises/ui-libraries-components/discussions)

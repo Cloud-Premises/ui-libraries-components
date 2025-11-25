@@ -9,7 +9,7 @@ First off, thank you for considering contributing to this Quran Application! Con
 - Start by forking the repository. You can do this by clicking the "Fork" button on the repository page.
 - Clone your forked repository to your local machine:
 
-  `git clone https://github.com/cloud-premises/ui-libraries-collection.git`
+  `git clone https://github.com/cloud-premises/ui-libraries-components.git`
 
 - Navigate to the project directory:
 
@@ -52,7 +52,7 @@ git commit -m "Add feature: your feature description"`
 
 ## Reporting Issues
 
-If you encounter any bugs or have a feature request, feel free to [open an issue](https://github.com/cloud-premises/ui-libraries-collection.git/issues).
+If you encounter any bugs or have a feature request, feel free to [open an issue](https://github.com/cloud-premises/ui-libraries-components.git/issues).
 
 ### When opening an issue, please provide
 
