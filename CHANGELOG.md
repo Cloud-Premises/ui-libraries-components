@@ -96,6 +96,6 @@ Thanks to all contributors who helped shape this initial release!
 
 ## Links
 
-- [Repository](https://github.com/cloud-premises/ui-libraries-components)
-- [Issues](https://github.com/cloud-premises/ui-libraries-components/issues)
-- [Discussions](https://github.com/cloud-premises/ui-libraries-components/discussions)
+- [Repository](https://github.com/cloud-premises/react-ui-lib-components)
+- [Issues](https://github.com/cloud-premises/react-ui-lib-components/issues)
+- [Discussions](https://github.com/cloud-premises/react-ui-lib-components/discussions)

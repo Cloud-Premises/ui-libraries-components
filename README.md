@@ -36,7 +36,7 @@ This repository provides automated installation scripts and starter configuratio
 ### Clone Repository
 
 ```bash
-git clone https://github.com/cloud-premises/ui-libraries-components.git
+git clone https://github.com/cloud-premises/react-ui-lib-components.git
 cd ui-libraries
 ```
 
@@ -643,7 +643,7 @@ Git
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/cloud-premises/ui-libraries-components.git
+git clone https://github.com/cloud-premises/react-ui-lib-components.git
 cd ui-libraries
 ```
 
@@ -837,8 +837,8 @@ If you find this repository helpful, please consider giving it a star! ⭐
 
 ## 📞 Support
 
-* **Issues:** [GitHub Issues](https://github.com/cloud-premises/ui-libraries-components/issues)
-* **Discussions:** [GitHub Discussions](https://github.com/cloud-premises/ui-libraries-components/discussions)
+* **Issues:** [GitHub Issues](https://github.com/cloud-premises/react-ui-lib-components/issues)
+* **Discussions:** [GitHub Discussions](https://github.com/cloud-premises/react-ui-lib-components/discussions)
 * **Documentation:** Each library folder contains detailed README
 
 ---
